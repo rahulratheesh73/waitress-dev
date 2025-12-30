@@ -36,14 +36,10 @@ const Index = () => {
               title={card.title}
               image={card.image}
               delay={index * 150}
-            />
+            />    
           ))}
         </div>
         {modal && <ChatBotModal/>}
-        <Link
-          href="/contact">
-        <Image className="absolute bottom-6 right-6 h-14 w-14 object-cover rounded-full shadow-md bg-linear-to-br from-orange-600 via-orange-500 to-orange-300 p-2 flex items-center justify-center" src={waiterImage} alt="Waiter" width={1000} height={1000} />
-        </Link>
       </div>
     </main>
   );
